@@ -1,0 +1,1 @@
+Run lstm_training.ipynb in Colab. Use GPU. Increase epochs as needed. Save model as .keras for modern format.

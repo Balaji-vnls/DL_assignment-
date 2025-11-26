@@ -1,0 +1,1 @@
+Run cnn_training.ipynb in Colab. Use GPU. Adjust dataset split and epochs as needed.
